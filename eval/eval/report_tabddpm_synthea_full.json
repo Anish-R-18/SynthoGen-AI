@@ -1,0 +1,63 @@
+{
+  "dataset_real": "data/processed/synthea_flattened.csv",
+  "dataset_synth": "data/synthetic/tabddpm_synthea.csv",
+  "target": "Cond_Essential_hypertension",
+  "utility": {
+    "baseline_accuracy": 0.86,
+    "baseline_f1": 0.8514,
+    "tstr_accuracy": 0.66,
+    "tstr_f1": 0.6817,
+    "utility_loss_gap": 0.2
+  },
+  "privacy_dcr": {
+    "avg_dcr": 17.7022,
+    "median_dcr": 17.0053,
+    "min_dcr": 10.0745,
+    "max_dcr": 26.3049,
+    "exact_match_count": 0,
+    "exact_match_percent": 0.0
+  },
+  "privacy_reidentification": {
+    "avg_risk_score": 0.0558,
+    "max_risk_score": 0.0903,
+    "min_risk_score": 0.0366,
+    "pct_high_risk": 0.0
+  },
+  "privacy_k_anonymity": {
+    "k_min": 183,
+    "k_max": 302,
+    "k_mean": 249.5,
+    "pct_records_k_leq_5": 0.0,
+    "distribution": {
+      "1-5": 0,
+      "6-10": 0,
+      "11-20": 0,
+      "21-50": 0,
+      "51+": 998
+    }
+  },
+  "fidelity_correlation": {
+    "corr_matrix_mae": 0.1023
+  },
+  "fidelity_column_shapes": {
+    "avg_ks_statistic": 0.3618,
+    "max_ks_statistic": 0.6954
+  },
+  "fidelity_pairwise_trends": {
+    "trend_accuracy_pct": 77.8,
+    "pairs_checked": 45
+  },
+  "fidelity_class_distribution": {
+    "jensen_shannon_divergence": 0.1757,
+    "per_class": {
+      "0": {
+        "real_pct": 75.45,
+        "synth_pct": 51.7
+      },
+      "1": {
+        "real_pct": 24.55,
+        "synth_pct": 48.3
+      }
+    }
+  }
+}

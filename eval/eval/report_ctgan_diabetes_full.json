@@ -1,0 +1,67 @@
+{
+  "dataset_real": "data/processed/diabetes_mcdd_clean.csv",
+  "dataset_synth": "data/synthetic/ctgan_diabetes.csv",
+  "target": "Diabetes_Target",
+  "utility": {
+    "baseline_accuracy": 0.9982,
+    "baseline_f1": 0.9982,
+    "tstr_accuracy": 0.8894,
+    "tstr_f1": 0.863,
+    "utility_loss_gap": 0.1088
+  },
+  "privacy_dcr": {
+    "avg_dcr": 3.8824,
+    "median_dcr": 3.8196,
+    "min_dcr": 1.4543,
+    "max_dcr": 8.2237,
+    "exact_match_count": 0,
+    "exact_match_percent": 0.0
+  },
+  "privacy_reidentification": {
+    "avg_risk_score": 0.2146,
+    "max_risk_score": 0.4075,
+    "min_risk_score": 0.1084,
+    "pct_high_risk": 0.0
+  },
+  "privacy_k_anonymity": {
+    "k_min": 1,
+    "k_max": 186,
+    "k_mean": 64.6,
+    "pct_records_k_leq_5": 0.3,
+    "distribution": {
+      "1-5": 24,
+      "6-10": 78,
+      "11-20": 224,
+      "21-50": 523,
+      "51+": 7285
+    }
+  },
+  "fidelity_correlation": {
+    "corr_matrix_mae": 0.0702
+  },
+  "fidelity_column_shapes": {
+    "avg_ks_statistic": 0.0847,
+    "max_ks_statistic": 0.3855
+  },
+  "fidelity_pairwise_trends": {
+    "trend_accuracy_pct": 86.7,
+    "pairs_checked": 45
+  },
+  "fidelity_class_distribution": {
+    "jensen_shannon_divergence": 0.0221,
+    "per_class": {
+      "0": {
+        "real_pct": 21.75,
+        "synth_pct": 24.37
+      },
+      "1": {
+        "real_pct": 5.83,
+        "synth_pct": 5.47
+      },
+      "2": {
+        "real_pct": 72.42,
+        "synth_pct": 70.16
+      }
+    }
+  }
+}

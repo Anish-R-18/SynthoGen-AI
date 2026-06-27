@@ -1,0 +1,63 @@
+{
+  "dataset_real": "data/processed/framingham_clean.csv",
+  "dataset_synth": "data/synthetic/ctgan_framingham.csv",
+  "target": "TenYearCHD",
+  "utility": {
+    "baseline_accuracy": 0.8243,
+    "baseline_f1": 0.7831,
+    "tstr_accuracy": 0.8302,
+    "tstr_f1": 0.7852,
+    "utility_loss_gap": -0.0059
+  },
+  "privacy_dcr": {
+    "avg_dcr": 2.2126,
+    "median_dcr": 1.9551,
+    "min_dcr": 0.521,
+    "max_dcr": 6.7104,
+    "exact_match_count": 0,
+    "exact_match_percent": 0.0
+  },
+  "privacy_reidentification": {
+    "avg_risk_score": 0.3363,
+    "max_risk_score": 0.6575,
+    "min_risk_score": 0.1297,
+    "pct_high_risk": 2.45
+  },
+  "privacy_k_anonymity": {
+    "k_min": 4,
+    "k_max": 269,
+    "k_mean": 64.2,
+    "pct_records_k_leq_5": 0.09,
+    "distribution": {
+      "1-5": 4,
+      "6-10": 23,
+      "11-20": 112,
+      "21-50": 822,
+      "51+": 3279
+    }
+  },
+  "fidelity_correlation": {
+    "corr_matrix_mae": 0.0986
+  },
+  "fidelity_column_shapes": {
+    "avg_ks_statistic": 0.0848,
+    "max_ks_statistic": 0.1722
+  },
+  "fidelity_pairwise_trends": {
+    "trend_accuracy_pct": 75.6,
+    "pairs_checked": 45
+  },
+  "fidelity_class_distribution": {
+    "jensen_shannon_divergence": 0.0106,
+    "per_class": {
+      "0": {
+        "real_pct": 84.81,
+        "synth_pct": 85.87
+      },
+      "1": {
+        "real_pct": 15.19,
+        "synth_pct": 14.13
+      }
+    }
+  }
+}
