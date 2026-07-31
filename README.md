@@ -10,9 +10,7 @@
 
 ---
 
-## 🌐 Live Demo
-
-**🔗 [synthetic-data-generation-for-social-good.streamlit.app](https://synthetic-data-generation-for-social-good.streamlit.app)**
+## Publication
 
 **📄 [IEEE DataPort Publication (DOI: 10.21227/64c7-vj34)](https://ieee-dataport.org/documents/provably-private-synthetic-ehr-cohorts-latent-diffusion-tabsyn)**
 
